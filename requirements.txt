@@ -1,0 +1,9 @@
+Django>=5.1
+djangorestframework
+psycopg2-binary
+djangorestframework-simplejwt
+social-auth-app-django
+drf-yasg
+django-modeltranslation
+django-redis
+python-dotenv
